@@ -1,4 +1,4 @@
-# ローカルAI記事同梱ツール (MuseGlimmer Share)
+# ローカルAI記事同梱ツール (MuseGlimmer)
 
 有料記事の購入者が、プログラミングの専門知識なしで、**Ollama**、**Open WebUI**、および **Muse Glimmer** を用いた安全なローカルAI環境を構築、診断、起動、停止、および削除するための管理ツールです。
 
